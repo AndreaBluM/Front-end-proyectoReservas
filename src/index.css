@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+body {
+  overflow-y: scroll;
+  background-color: #0d0d0d;
+}
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* Personaliza el contenedor del scrollbar */
+::-webkit-scrollbar {
+  width: 6px; /* Ancho de la barra vertical */
+  height: 6px; /* Alto de la barra horizontal */
+  background: rgba(0, 0, 0, 0.1); /* Fondo del contenedor de la barra */
+}
+
+/* Cambia el diseño del track (el fondo del scrollbar) */
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1); /* Fondo del track */
+  border-radius: 10px; /* Bordes redondeados */
+}
+
+/* Cambia el diseño del thumb (la parte que se mueve) */
+::-webkit-scrollbar-thumb {
+  background: #46D0F2; /* Color del scrollbar */
+  border-radius: 10px; /* Bordes redondeados */
+}
+
+/* Estilo al interactuar (hover) con el thumb */
+::-webkit-scrollbar-thumb:hover {
+  background: #235784; /* Más oscuro al pasar el cursor */
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
